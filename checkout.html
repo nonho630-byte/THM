@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt hàng | LUXE FASHION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="checkout">
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">LUXE <span>FASHION</span></a>
+      <nav class="nav">
+        <a href="index.html">Trang chủ</a>
+        <a href="cart.html">Giỏ hàng</a>
+      </nav>
+      <div class="header__actions">
+        <a href="cart.html" class="cart-btn" aria-label="Giỏ hàng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="cart-count" data-count="0">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="container section">
+    <h1 class="page-title">Đặt Hàng</h1>
+    <div class="checkout-layout">
+      <form id="checkoutForm">
+        <div class="form-section">
+          <h3>Thông tin giao hàng</h3>
+          <div class="form-grid">
+            <div class="form-group full">
+              <label for="fullName">Họ và tên *</label>
+              <input type="text" id="fullName" name="fullName" required placeholder="Nguyễn Văn A">
+              <div class="error-msg">Vui lòng nhập họ tên</div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Số điện thoại *</label>
+              <input type="tel" id="phone" name="phone" required placeholder="0901234567">
+              <div class="error-msg">Số điện thoại không hợp lệ</div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="email@example.com">
+            </div>
+            <div class="form-group full">
+              <label for="address">Địa chỉ *</label>
+              <input type="text" id="address" name="address" required placeholder="Số nhà, tên đường">
+              <div class="error-msg">Vui lòng nhập địa chỉ</div>
+            </div>
+            <div class="form-group">
+              <label for="city">Tỉnh / Thành phố *</label>
+              <select id="city" name="city" required>
+                <option value="">Chọn thành phố</option>
+                <option value="Hà Nội">Hà Nội</option>
+                <option value="TP. Hồ Chí Minh">TP. Hồ Chí Minh</option>
+                <option value="Đà Nẵng">Đà Nẵng</option>
+                <option value="Hải Phòng">Hải Phòng</option>
+                <option value="Cần Thơ">Cần Thơ</option>
+                <option value="Khác">Khác</option>
+              </select>
+              <div class="error-msg">Vui lòng chọn thành phố</div>
+            </div>
+            <div class="form-group full">
+              <label for="note">Ghi chú</label>
+              <textarea id="note" name="note" placeholder="Ghi chú thêm cho đơn hàng..."></textarea>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h3>Phương thức thanh toán</h3>
+          <div class="payment-methods">
+            <label class="payment-option selected">
+              <input type="radio" name="payment" value="cod" checked>
+              <span>Thanh toán khi nhận hàng (COD)</span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="bank">
+              <span>Chuyển khoản ngân hàng</span>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="momo">
+              <span>Ví MoMo</span>
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--full">Xác nhận đặt hàng</button>
+      </form>
+
+      <div class="cart-summary" id="orderSummary"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">&copy; 2026 LUXE FASHION. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LUXE FASHION - Thời trang cao cấp với 50+ sản phẩm quần áo chất lượng">
+  <title>LUXE FASHION | Thời Trang Cao Cấp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <header class="header">
+    <div class="container header__inner">
+      <button class="menu-toggle" aria-label="Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+      <a href="index.html" class="logo">LUXE <span>FASHION</span></a>
+      <nav class="nav">
+        <a href="index.html" class="active">Trang chủ</a>
+        <a href="index.html#products">Sản phẩm</a>
+        <a href="cart.html">Giỏ hàng</a>
+      </nav>
+      <div class="header__actions">
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input type="text" id="searchInput" placeholder="Tìm sản phẩm...">
+        </div>
+        <a href="cart.html" class="cart-btn" aria-label="Giỏ hàng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="cart-count" data-count="0">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="container">
+      <div class="hero__content">
+        <span class="hero__tag">Bộ sưu tập mới 2026</span>
+        <h1 class="hero__title">Phong Cách<br>Đẳng Cấp Mỗi Ngày</h1>
+        <p class="hero__desc">Khám phá 50 sản phẩm thời trang được tuyển chọn kỹ lưỡng — từ áo thun basic đến váy dạ hội sang trọng.</p>
+        <a href="#products" class="btn btn--primary">Khám phá ngay</a>
+        <div class="hero__stats">
+          <div class="hero__stat"><strong>50+</strong><span>Sản phẩm</span></div>
+          <div class="hero__stat"><strong>10K+</strong><span>Khách hàng</span></div>
+          <div class="hero__stat"><strong>4.8★</strong><span>Đánh giá</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section__header">
+        <div class="section__tag">Bộ sưu tập</div>
+        <h2 class="section__title">Sản Phẩm Nổi Bật</h2>
+      </div>
+      <div class="categories">
+        <button class="category-btn active" data-category="all">Tất cả</button>
+        <button class="category-btn" data-category="ao-thun">Áo thun</button>
+        <button class="category-btn" data-category="ao-so-mi">Áo sơ mi</button>
+        <button class="category-btn" data-category="quan">Quần</button>
+        <button class="category-btn" data-category="vay-dam">Váy & Đầm</button>
+        <button class="category-btn" data-category="ao-khoac">Áo khoác</button>
+        <button class="category-btn" data-category="phu-kien">Phụ kiện</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="logo">LUXE <span>FASHION</span></div>
+          <p>Thương hiệu thời trang cao cấp, mang đến phong cách sang trọng và chất lượng vượt trội cho mọi khách hàng.</p>
+        </div>
+        <div>
+          <h4>Danh mục</h4>
+          <ul>
+            <li><a href="index.html#products">Áo thun</a></li>
+            <li><a href="index.html#products">Áo sơ mi</a></li>
+            <li><a href="index.html#products">Quần</a></li>
+            <li><a href="index.html#products">Váy & Đầm</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hỗ trợ</h4>
+          <ul>
+            <li><a href="#">Chính sách đổi trả</a></li>
+            <li><a href="#">Hướng dẫn mua hàng</a></li>
+            <li><a href="#">Vận chuyển</a></li>
+            <li><a href="#">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Liên hệ</h4>
+          <ul>
+            <li>Hotline: 1900 xxxx</li>
+            <li>Email: support@luxefashion.vn</li>
+            <li>Hà Nội, Việt Nam</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">&copy; 2026 LUXE FASHION. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
